@@ -1,0 +1,155 @@
+
+body {
+    
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+/* --- Header / Top Navigation Bar --- */
+.main-header {
+    background-color: #ff9900; /* Orange color from the design */
+    padding:14px 16px;
+    text-align: center;
+}
+
+.about-heading{
+  color: #ff9900;
+  font-size: 30px;
+}
+
+.about-text{
+  font-size: 18px;
+  justify-items: center;
+}
+
+.top-nav {
+    display: inline-block;
+    padding: 0 20px;
+    
+}
+
+.nav-item {
+    color: #000;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight:500;
+    padding: 12px 18px;
+    margin: 0 5px;
+    display: inline-block;
+}
+
+.nav-item:hover{
+  background-color: white;
+  border-radius: 12px;
+  color: red;
+  transition: all 0.5ms;
+}
+
+
+
+/* --- Global Map Section --- */
+.map-section {
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-top: 10px solid #ff9900;
+    border-bottom: 1px solid #444;
+}
+.map-section img{
+  width: 100%;
+  height: 500px;
+}
+
+/* --- Main Content Area --- */
+.main-content {
+    background-color: #fff;
+    padding: 40px 10%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.info-block {
+    width: 60%;
+    padding-right: 20px;
+}
+
+.what-we-do-block {
+    width: 35%;
+    border-left: 1px solid #ddd;
+    padding-left: 30px;
+    position: relative;
+}
+.what-we-do-heading{
+  color: rgb(163, 200, 83);
+}
+
+.what-we-do-text{
+  font-size: 18px;
+}
+.welcome-heading {
+    color: #ff9900;
+    font-size: 30px;
+}
+
+.welcome-text{
+  font-size: 18px;
+}
+
+.avatar {
+    /* Placeholder for the avatar image */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ccc;
+    display: block;
+    margin-bottom: 10px;
+}
+.avatar img{
+  height: 60px;
+  width: 60px;
+  border-radius: 50px;
+  
+}
+
+
+/*image div create */
+.container{
+  display: flex;
+  width: 90%;
+  margin: 20px auto;
+  gap: 10px;
+}
+.image-box{
+  width: 33.33%;
+  border: 1.5px solid #000;
+    font-size: 24px;
+  padding: 10px;
+  text-align: center;
+}
+.image-box img{
+  height: auto;
+  width: 100%;
+  display: block;
+}
+.image-box p{
+  font-size: 20px;
+  color: #ff9900;
+  font-weight:600;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.simple-footer{
+  background-color: #645959;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+}
+
+.the-text{
+  margin: 8px;
+  font-size: 15px;
+}
+/* The Code End */
